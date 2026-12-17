@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+next-env.d.ts
+*.tsbuildinfo
+
+# one-off admin scripts
+scripts/create-hod-user.mjs
+
+# Supabase CLI local state
+supabase/.temp
+supabase/.branches
